@@ -1,0 +1,2 @@
+# student-portal-demo
+An all-in-one platform designed to streamline academic life for students by centralizing access to courses, grades, schedules, resources, and communication tools.
